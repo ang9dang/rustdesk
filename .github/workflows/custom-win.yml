@@ -1,0 +1,8 @@
+name: Custom Windows Build
+on:
+  workflow_dispatch:
+jobs:
+  build-win64:
+    uses: ./.github/workflows/flutter-build.yml
+    with:
+      upload-artifact: true
